@@ -1,0 +1,14 @@
+{
+  "name": "PromptForge AI",
+  "description": "A high-performance AI-powered platform to generate complete, production-ready applications and websites from natural language prompts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Code Generation",
+    "Real-time Preview",
+    "Built-in Code Editor",
+    "Firebase Integration"
+  ]
+}
